@@ -1,5 +1,9 @@
-Summary
+## Einleitung
+Webapplikation für die Lohnzahlung nach Schweizer Recht. Die erste Version der Lösung wurde Ende 2014 produktiv genutzt. Seitdem wurde diese laufend weiter entwickelt.
 
-Webapplikation für die Lohnauszahlung nach spezifischen Anforderungen von XWare GmbH
-
-grafik.png
+## Module
+* Konfiguration und Hilfstabellen
+* Definition Lohnnebenkosten
+* Definition BVG
+* Definition Lohn
+* Reporting
