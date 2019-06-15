@@ -7,7 +7,6 @@ Ein Docker Image kann von [Dockerhub](https://cloud.docker.com/repository/docker
 
 
 ## Installation
-Folgende technische Komponenten kommen zum Einsatz
 tbd
 
 ## User Dokumentation
