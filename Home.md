@@ -8,7 +8,7 @@ Ein Docker Image kann von [Dockerhub](https://cloud.docker.com/repository/docker
 ***
 
 ## Installation
-Page [Page](https://github.com/jmurighub/SeicentoSalary/wiki/Home)
+[Page](https://github.com/jmurighub/SeicentoSalary/wiki/Installation-SeicentoSalary)
 
 ## User Dokumentation
-tbd
+[Page](https://github.com/jmurighub/SeicentoSalary/wiki/Usersmanual-SeicentoSalary)
